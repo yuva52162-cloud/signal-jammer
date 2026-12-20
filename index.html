@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080b1b"><meta name="description" content="Signal Jammer G0465 — protect the neon communication relay.">
+  <title>Signal Jammer | G0465</title><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <main class="app">
+    <header class="topbar"><a class="brand" href="#" aria-label="Signal Jammer home"><img src="assets/logo.svg" alt=""><span>SIGNAL<span class="brand-accent">JAMMER</span></span></a><span class="game-tag">CYBER / TECH <b>G0465</b></span></header>
+    <section id="intro" class="screen intro-screen">
+      <div class="hero-copy"><p class="eyebrow">◆ COMMUNICATION NETWORK // SYSTEM ONLINE</p><h1>Protect the<br><span>signal.</span></h1><p class="lead">Interference is approaching the relay. Tune your receiver, time your pulse, and keep the channel alive.</p>
+      <div class="feature-row"><span>✦ 2 LEVELS</span><span>✦ COLOUR MATCH</span><span>✦ QUICK PLAY</span></div><button id="startBtn" class="primary-btn">INITIALIZE GAME <span>→</span></button></div>
+      <div class="briefing-card"><div class="card-head"><span class="live-dot"></span> FIELD BRIEFING <span class="card-code">SYS / 0465</span></div><div class="relay-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="relay-core">⌁</div><div class="signal signal-cyan"></div><div class="signal signal-pink"></div><div class="signal signal-amber"></div></div><div class="briefing-grid"><div><small>MISSION</small><strong>Defend the relay</strong></div><div><small>THREAT</small><strong>Signal interference</strong></div></div>
+      <div class="howto"><h3>HOW TO PLAY</h3><p><kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd> Change signal colour</p><p><kbd>SPACE</kbd> Fire a jammer pulse</p><p>Match the incoming signal colour, then pulse before it reaches the relay.</p></div></div>
+    </section>
+    <section id="gameScreen" class="screen game-screen hidden">
+      <div class="game-heading"><div><p class="eyebrow">LIVE OPERATION</p><h2 id="levelTitle">LEVEL 01 <span>· SIGNAL BASICS</span></h2></div><div class="game-actions"><button id="pauseBtn" class="ghost-btn">Ⅱ PAUSE</button><button id="restartBtn" class="ghost-btn">↻ RESET</button></div></div>
+      <div class="hud"><div class="hud-item"><small>SCORE</small><strong id="score">0000</strong></div><div class="hud-item"><small>TIME</small><strong id="time">45</strong></div><div class="hud-item integrity"><small>CHANNEL INTEGRITY</small><strong id="integrity">100%</strong><div class="integrity-track"><i id="integrityBar"></i></div></div><div class="hud-item frequency"><small>ACTIVE FREQUENCY</small><strong id="frequency">CYAN</strong></div></div>
+      <div class="canvas-wrap"><canvas id="arena" width="960" height="540" aria-label="Signal Jammer game arena"></canvas><div id="toast" class="toast hidden"></div><div id="pauseOverlay" class="overlay hidden"><div><h2>SYSTEM PAUSED</h2><p>Take a moment. The channel is on hold.</p><button id="resumeBtn" class="primary-btn">RESUME</button></div></div></div>
+      <div class="controls"><div class="tune-controls"><button data-tune="-1" aria-label="Previous frequency">◀</button><span>TUNE FREQUENCY</span><button data-tune="1" aria-label="Next frequency">▶</button></div><div class="swatches"><button data-color="0" class="swatch cyan active" aria-label="Select cyan"></button><button data-color="1" class="swatch pink" aria-label="Select magenta"></button><button data-color="2" class="swatch amber" aria-label="Select amber"></button></div><button id="jamBtn" class="jam-btn">✦ JAM PULSE <small>SPACE</small></button></div>
+      <p class="mobile-hint">Tip: Select the matching colour and tap JAM when signals approach.</p>
+    </section>
+    <section id="resultScreen" class="screen result-screen hidden"><div class="result-card"><div id="resultIcon" class="result-icon">✦</div><p class="eyebrow" id="resultEyebrow">MISSION REPORT</p><h2 id="resultTitle">CHANNEL SECURED</h2><p id="resultText">Great work, operator.</p><div class="result-score"><small>FINAL SCORE</small><strong id="finalScore">0000</strong></div><button id="continueBtn" class="primary-btn">CONTINUE <span>→</span></button><button id="againBtn" class="ghost-btn">↻ PLAY AGAIN</button></div></section>
+    <footer><span>G0465 SIGNAL JAMMER</span><span>KEEP THE CHANNEL CLEAR <b>◆</b></span></footer>
+  </main><script src="game.js"></script>
+</body></html>
